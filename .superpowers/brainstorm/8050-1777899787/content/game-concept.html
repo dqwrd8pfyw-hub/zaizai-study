@@ -1,0 +1,78 @@
+<h2>🎮 卡通游戏风 — 概念设计</h2>
+<p class="subtitle">整体风格和色彩方案</p>
+
+<div class="section">
+  <h3>🎨 色彩方案</h3>
+  <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+    <div style="width: 80px; height: 80px; background: #FF6B6B; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 12px;">主色<br>珊瑚红</div>
+    <div style="width: 80px; height: 80px; background: #4ECDC4; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 12px;">辅色<br>碧蓝</div>
+    <div style="width: 80px; height: 80px; background: #FFD93D; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: #333; font-weight: 700; font-size: 12px;">强调<br>阳光黄</div>
+    <div style="width: 80px; height: 80px; background: #6BCB77; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 12px;">成功<br>薄荷绿</div>
+    <div style="width: 80px; height: 80px; background: #A66CFF; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 12px;">神秘<br>紫</div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>🆕 导航结构调整</h3>
+  <p style="font-size: 14px; color: #666; margin-bottom: 12px;">从5个Tab精简为<strong>4个</strong>，把"学习"和"练习"合并</p>
+  <div class="cards" style="grid-template-columns: repeat(4, 1fr); display: grid; gap: 8px;">
+    <div class="card" style="padding: 16px; text-align: center; background: linear-gradient(135deg, #FF6B6B, #FF8E53); color: white; border: none;">
+      <div style="font-size: 28px;">🏠</div>
+      <div style="font-size: 14px; font-weight: 700;">首页</div>
+      <div style="font-size: 11px;">任务+进度</div>
+    </div>
+    <div class="card" style="padding: 16px; text-align: center; background: linear-gradient(135deg, #4ECDC4, #44B09E); color: white; border: none;">
+      <div style="font-size: 28px;">⚔️</div>
+      <div style="font-size: 14px; font-weight: 700;">闯关</div>
+      <div style="font-size: 11px;">学→练→通关</div>
+    </div>
+    <div class="card" style="padding: 16px; text-align: center; background: linear-gradient(135deg, #A66CFF, #8B5CF6); color: white; border: none;">
+      <div style="font-size: 28px;">🏆</div>
+      <div style="font-size: 14px; font-weight: 700;">成就</div>
+      <div style="font-size: 11px;">勋章+排行</div>
+    </div>
+    <div class="card" style="padding: 16px; text-align: center; background: linear-gradient(135deg, #FFD93D, #FFB347); color: #333; border: none;">
+      <div style="font-size: 28px;">👤</div>
+      <div style="font-size: 14px; font-weight: 700;">我的</div>
+      <div style="font-size: 11px;">资料+统计</div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>🎯 核心机制：学→练→通关</h3>
+  <div class="mockup" style="font-size: 14px;">
+    <div style="background: #FFF8E1; padding: 16px; border-radius: 12px;">
+      <strong>每日任务 = 关卡</strong><br>
+      📖 <strong>关卡1：字词基础</strong> → 看学习卡片 → 做5题 → 全对得⭐ → 解锁下一关<br>
+      🧮 <strong>关卡2：计算训练</strong> → 看技巧 → 做5题 → 全对得⭐ → 解锁下一关<br>
+      🔤 <strong>关卡3：单词认读</strong> → 听读单词 → 做5题 → 全对得⭐ → 通关！🎉
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>⭐ 激励系统</h3>
+  <div style="display: flex; gap: 12px;">
+    <div style="flex: 1; background: #FFF; border-radius: 12px; padding: 12px; text-align: center; border: 2px solid #FFD93D;">
+      <div style="font-size: 24px;">⭐</div>
+      <div style="font-size: 12px; font-weight: 600;">星星</div>
+      <div style="font-size: 11px; color: #666;">每关全对得1星</div>
+    </div>
+    <div style="flex: 1; background: #FFF; border-radius: 12px; padding: 12px; text-align: center; border: 2px solid #A66CFF;">
+      <div style="font-size: 24px;">🏅</div>
+      <div style="font-size: 12px; font-weight: 600;">勋章</div>
+      <div style="font-size: 11px; color: #666;">里程碑成就</div>
+    </div>
+    <div style="flex: 1; background: #FFF; border-radius: 12px; padding: 12px; text-align: center; border: 2px solid #4ECDC4;">
+      <div style="font-size: 24px;">🔥</div>
+      <div style="font-size: 12px; font-weight: 600;">连续</div>
+      <div style="font-size: 11px; color: #666;">连续学习天数</div>
+    </div>
+    <div style="flex: 1; background: #FFF; border-radius: 12px; padding: 12px; text-align: center; border: 2px solid #FF6B6B;">
+      <div style="font-size: 24px;">💪</div>
+      <div style="font-size: 12px; font-weight: 600;">等级</div>
+      <div style="font-size: 11px; color: #666;">青铜→王者</div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,139 @@
+<h2>🏆 成就页设计</h2>
+<p class="subtitle">勋章·打卡·楼层卡收集册</p>
+
+<!-- 成就页主设计 -->
+<div style="max-width: 375px; margin: 20px auto 0; background: #F2F2F7; border-radius: 24px; overflow: hidden; font-family: -apple-system, sans-serif;">
+
+  <!-- 顶部统计 -->
+  <div style="background: white; padding: 20px; border-bottom: 1px solid #F2F2F7;">
+    <div style="font-size: 28px; font-weight: 700;">🏆 成就</div>
+    <div style="display: flex; gap: 12px; margin-top: 14px;">
+      <div style="flex:1; background: #FFF8E1; border-radius: 12px; padding: 14px; text-align: center;">
+        <div style="font-size: 28px;">🔥</div>
+        <div style="font-size: 22px; font-weight: 700;">5</div>
+        <div style="font-size: 12px; color: #856404;">连续天数</div>
+      </div>
+      <div style="flex:1; background: #FFF8E1; border-radius: 12px; padding: 14px; text-align: center;">
+        <div style="font-size: 28px;">⭐</div>
+        <div style="font-size: 22px; font-weight: 700;">12</div>
+        <div style="font-size: 12px; color: #856404;">总星星</div>
+      </div>
+      <div style="flex:1; background: #F3E8FF; border-radius: 12px; padding: 14px; text-align: center;">
+        <div style="font-size: 28px;">🏅</div>
+        <div style="font-size: 22px; font-weight: 700;">3</div>
+        <div style="font-size: 12px; color: #6B21A8;">勋章</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 打卡日历 -->
+  <div style="padding: 16px;">
+    <div style="background: white; border-radius: 16px; padding: 16px; margin-bottom: 12px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <span style="font-size: 16px; font-weight: 600;">📅 打卡日历</span>
+        <span style="font-size: 13px; color: #8E8E93;">2026年5月</span>
+      </div>
+      <!-- 日历网格 -->
+      <div style="display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; font-size: 12px;">
+        <div style="color: #8E8E93; padding: 4px;">日</div>
+        <div style="color: #8E8E93; padding: 4px;">一</div>
+        <div style="color: #8E8E93; padding: 4px;">二</div>
+        <div style="color: #8E8E93; padding: 4px;">三</div>
+        <div style="color: #8E8E93; padding: 4px;">四</div>
+        <div style="color: #8E8E93; padding: 4px;">五</div>
+        <div style="color: #8E8E93; padding: 4px;">六</div>
+
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;">1</div>
+
+        <div style="padding: 6px; background: #E8F5E9; border-radius: 8px; color: #34C759;">2 ✓</div>
+        <div style="padding: 6px; background: #E8F5E9; border-radius: 8px; color: #34C759;">3 ✓</div>
+        <div style="padding: 6px;">4</div>
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;"></div>
+        <div style="padding: 6px;"></div>
+      </div>
+      <div style="text-align: center; margin-top: 8px;">
+        <div style="background: #007AFF; border-radius: 12px; padding: 12px; color: white; font-weight: 600; font-size: 15px; cursor: pointer;">📅 今日打卡</div>
+      </div>
+    </div>
+
+    <!-- 勋章墙 -->
+    <div style="background: white; border-radius: 16px; padding: 16px; margin-bottom: 12px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <span style="font-size: 16px; font-weight: 600;">🏅 勋章墙</span>
+        <span style="font-size: 13px; color: #8E8E93;">3/10</span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; text-align: center;">
+        <!-- 已获得 -->
+        <div style="width: 52px; height: 52px; background: #FFF8E1; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto;">🌟</div>
+        <div style="width: 52px; height: 52px; background: #FFF8E1; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto;">🔥</div>
+        <div style="width: 52px; height: 52px; background: #FFF8E1; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto;">💯</div>
+        <!-- 未获得 -->
+        <div style="width: 52px; height: 52px; background: #F2F2F7; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto; opacity: 0.4;">🏅</div>
+        <div style="width: 52px; height: 52px; background: #F2F2F7; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto; opacity: 0.4;">⚡</div>
+        <div style="width: 52px; height: 52px; background: #F2F2F7; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto; opacity: 0.4;">👑</div>
+        <div style="width: 52px; height: 52px; background: #F2F2F7; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto; opacity: 0.4;">🎯</div>
+        <div style="width: 52px; height: 52px; background: #F2F2F7; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto; opacity: 0.4;">📚</div>
+        <div style="width: 52px; height: 52px; background: #F2F2F7; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto; opacity: 0.4;">💎</div>
+        <div style="width: 52px; height: 52px; background: #F2F2F7; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; margin: 0 auto; opacity: 0.4;">🏆</div>
+      </div>
+      <div style="font-size: 12px; color: #8E8E93; text-align: center; margin-top: 8px;">已获得：🌟初学者 · 🔥连续3天 · 💯满分通关</div>
+    </div>
+
+    <!-- 楼层卡收集册 -->
+    <div style="background: white; border-radius: 16px; padding: 16px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+        <span style="font-size: 16px; font-weight: 600;">🃏 楼层卡收集册</span>
+        <span style="font-size: 13px; color: #8E8E93;">2/5</span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+        <!-- 已收集 -->
+        <div style="background: linear-gradient(135deg, #E8F5E9, #C8E6C9); border-radius: 12px; padding: 14px 8px; text-align: center;">
+          <div style="font-size: 20px; font-weight: 800; color: #2E7D32;">L1</div>
+          <div style="font-size: 11px; font-weight: 600; color: #2E7D32; margin-top: 4px;">字词回廊</div>
+          <div style="font-size: 16px; margin-top: 6px;">⭐⭐⭐</div>
+        </div>
+        <div style="background: linear-gradient(135deg, #E8F5E9, #C8E6C9); border-radius: 12px; padding: 14px 8px; text-align: center;">
+          <div style="font-size: 20px; font-weight: 800; color: #2E7D32;">L2</div>
+          <div style="font-size: 11px; font-weight: 600; color: #2E7D32; margin-top: 4px;">成语图书馆</div>
+          <div style="font-size: 16px; margin-top: 6px;">⭐⭐</div>
+        </div>
+        <!-- 未收集 -->
+        <div style="background: #F2F2F7; border-radius: 12px; padding: 14px 8px; text-align: center; opacity: 0.5;">
+          <div style="font-size: 20px; font-weight: 800; color: #C7C7CC;">L3</div>
+          <div style="font-size: 11px; color: #C7C7CC; margin-top: 4px;">古诗桃源</div>
+          <div style="font-size: 16px; margin-top: 6px; color: #C7C7CC;">?</div>
+        </div>
+        <div style="background: #F2F2F7; border-radius: 12px; padding: 14px 8px; text-align: center; opacity: 0.5;">
+          <div style="font-size: 20px; font-weight: 800; color: #C7C7CC;">L4</div>
+          <div style="font-size: 11px; color: #C7C7CC; margin-top: 4px;">句子迷宫</div>
+          <div style="font-size: 16px; margin-top: 6px; color: #C7C7CC;">?</div>
+        </div>
+        <div style="background: #F2F2F7; border-radius: 12px; padding: 14px 8px; text-align: center; opacity: 0.5;">
+          <div style="font-size: 20px; font-weight: 800; color: #C7C7CC;">L5</div>
+          <div style="font-size: 11px; color: #C7C7CC; margin-top: 4px;">阅读冒险</div>
+          <div style="font-size: 16px; margin-top: 6px; color: #C7C7CC;">?</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="section" style="margin-top: 20px;">
+  <p style="font-size: 14px; color: #666;"><strong>成就页设计要点：</strong></p>
+  <ul style="font-size: 13px; color: #666;">
+    <li>顶部三大数据卡片：连续天数、总星星、勋章数量</li>
+    <li>打卡日历：显示本月打卡记录，一键今日打卡</li>
+    <li>勋章墙：10枚勋章网格，已获得彩色，未获得灰色</li>
+    <li>楼层卡收集册：按科目展示，已收集显示星星评价</li>
+  </ul>
+  <p style="font-size: 14px; color: #666; margin-top: 8px;">成就页这样设计OK吗？</p>
+</div>

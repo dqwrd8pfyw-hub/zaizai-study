@@ -1,0 +1,46 @@
+<h2>功能缺口分析</h2>
+<p class="subtitle">产品经理视角：当前缺什么</p>
+
+<div class="section">
+  <h3>🔴 核心缺口（推荐优先做）</h3>
+
+  <div class="cards" style="display: flex; flex-direction: column; gap: 12px;">
+    <div class="card" data-choice="gap1" onclick="toggleSelect(this)">
+      <div class="card-body">
+        <h3>1️⃣ 学练没有打通</h3>
+        <p>目前"学习"和"练习"是分开的两个Tab。理想流程应该是：<br>
+        <strong>学完一个知识点 → 立刻做对应的练习题 → 对了继续，错了收藏</strong><br>
+        这样学完就练，记忆效果最好。TECH_DESIGN.md里已经规划了这个但还没实现。</p>
+      </div>
+    </div>
+
+    <div class="card" data-choice="gap2" onclick="toggleSelect(this)">
+      <div class="card-body">
+        <h3>2️⃣ 错题没有自动复习机制</h3>
+        <p>目前错题只是收藏起来，需要手动点进去复习。缺少：<br>
+        • 错题自动加入明天的练习计划<br>
+        • 间隔重复（第1天、第3天、第7天自动重现）<br>
+        • 错题集中度提示（"在在，这个题型错3次了，需要加强"）</p>
+      </div>
+    </div>
+
+    <div class="card" data-choice="gap3" onclick="toggleSelect(this)">
+      <div class="card-body">
+        <h3>3️⃣ 学习内容太"静态"</h3>
+        <p>当前学习页只是展示文字，缺少互动性。三年级小朋友容易走神。<br>
+        建议：翻转卡片、点击发音、拖动匹配、填空互动——让学习像玩游戏。</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>🟡 锦上添花（后续考虑）</h3>
+  <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px;">
+    <div>• 🎯 <strong>番茄钟/专注计时</strong> — 学习计划里有时间安排但app没有计时工具</div>
+    <div>• 🏆 <strong>成就/勋章系统</strong> — 连续打卡7天得"坚持不懈"勋章，满分得"学霸"勋章</div>
+    <div>• 👨‍👩‍👦 <strong>家长端</strong> — 微信推送学习报告，不用打开app就能看到进度</div>
+    <div>• 🔊 <strong>语音朗读</strong> — 英语单词和句子发音（已经规划在TECH_DESIGN里）</div>
+    <div>• 📈 <strong>趋势图表</strong> — 各科成绩曲线，薄弱知识点可视化</div>
+  </div>
+</div>

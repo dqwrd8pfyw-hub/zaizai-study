@@ -1,0 +1,113 @@
+<h2>⚔️ 闯关页面 — 苹果风</h2>
+<p class="subtitle">极简干净，一个主色贯穿</p>
+
+<div style="max-width: 375px; margin: 20px auto 0; background: #F2F2F7; border-radius: 24px; overflow: hidden; font-family: -apple-system, sans-serif;">
+
+  <!-- 简洁顶部 -->
+  <div style="padding: 20px 20px 12px;">
+    <div style="display: flex; justify-content: space-between; align-items: baseline;">
+      <div>
+        <div style="font-size: 13px; color: #8E8E93; font-weight: 500;">闯关</div>
+        <div style="font-size: 28px; font-weight: 700; color: #1C1C1E; letter-spacing: -0.5px;">语文</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px;">
+        <div style="display: flex; align-items: center; gap: 4px;">
+          <span style="color: #FFD60A; font-size: 18px;">⭐</span>
+          <span style="font-size: 17px; font-weight: 600; color: #1C1C1E;">12</span>
+        </div>
+        <div style="color: #8E8E93; font-size: 15px; font-weight: 500;">2/5</div>
+      </div>
+    </div>
+    <!-- 科目切换 - 简约 Segmented Control -->
+    <div style="display: flex; margin-top: 16px; background: #E5E5EA; border-radius: 9px; padding: 2px;">
+      <div style="flex:1; text-align: center; padding: 6px 0; background: white; border-radius: 7px; font-size: 14px; font-weight: 600; color: #1C1C1E; box-shadow: 0 1px 3px rgba(0,0,0,0.08);">语文</div>
+      <div style="flex:1; text-align: center; padding: 6px 0; font-size: 14px; color: #8E8E93;">数学</div>
+      <div style="flex:1; text-align: center; padding: 6px 0; font-size: 14px; color: #8E8E93;">英语</div>
+    </div>
+  </div>
+
+  <!-- 关卡列表 -->
+  <div style="padding: 8px 20px 20px; display: flex; flex-direction: column; gap: 2px;">
+
+    <!-- L1 已完成 -->
+    <div style="background: white; border-radius: 12px; padding: 16px; display: flex; align-items: center; gap: 14px;">
+      <div style="width: 40px; height: 40px; border-radius: 10px; background: #F2F2F7; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #8E8E93; flex-shrink: 0;">L1</div>
+      <div style="flex:1;">
+        <div style="font-size: 16px; font-weight: 600; color: #1C1C1E;">字词回廊</div>
+        <div style="font-size: 13px; color: #8E8E93;">多音字 · 形近字</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 6px;">
+        <span style="color: #FFD60A;">⭐</span>
+        <span style="color: #E5E5EA;">☆☆</span>
+      </div>
+      <div style="color: #34C759; font-size: 20px;">✓</div>
+    </div>
+
+    <!-- L2 已完成 -->
+    <div style="background: white; border-radius: 12px; padding: 16px; display: flex; align-items: center; gap: 14px;">
+      <div style="width: 40px; height: 40px; border-radius: 10px; background: #F2F2F7; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #8E8E93; flex-shrink: 0;">L2</div>
+      <div style="flex:1;">
+        <div style="font-size: 16px; font-weight: 600; color: #1C1C1E;">成语图书馆</div>
+        <div style="font-size: 13px; color: #8E8E93;">常用成语</div>
+      </div>
+      <div style="display: flex; align-items: center; gap: 6px;">
+        <span style="color: #FFD60A;">⭐</span>
+        <span style="color: #E5E5EA;">☆☆</span>
+      </div>
+      <div style="color: #34C759; font-size: 20px;">✓</div>
+    </div>
+
+    <!-- L3 当前关卡 -->
+    <div style="background: white; border-radius: 12px; padding: 16px; display: flex; align-items: center; gap: 14px; border-left: 4px solid #007AFF; box-shadow: 0 2px 12px rgba(0,122,255,0.12);">
+      <div style="width: 40px; height: 40px; border-radius: 10px; background: #007AFF; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: white; flex-shrink: 0;">L3</div>
+      <div style="flex:1;">
+        <div style="font-size: 16px; font-weight: 600; color: #1C1C1E;">古诗桃源</div>
+        <div style="font-size: 13px; color: #8E8E93;">必背古诗词</div>
+        <!-- 细进度条 -->
+        <div style="margin-top: 8px; height: 4px; background: #F2F2F7; border-radius: 2px; width: 100%;">
+          <div style="height: 100%; width: 45%; background: #007AFF; border-radius: 2px;"></div>
+        </div>
+      </div>
+      <div style="background: #007AFF; border-radius: 8px; padding: 6px 14px; color: white; font-size: 14px; font-weight: 600;">继续</div>
+    </div>
+
+    <!-- L4 未解锁 -->
+    <div style="background: white; border-radius: 12px; padding: 16px; display: flex; align-items: center; gap: 14px; opacity: 0.5;">
+      <div style="width: 40px; height: 40px; border-radius: 10px; background: #F2F2F7; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #C7C7CC; flex-shrink: 0;">L4</div>
+      <div style="flex:1;">
+        <div style="font-size: 16px; font-weight: 600; color: #C7C7CC;">句子迷宫</div>
+        <div style="font-size: 13px; color: #C7C7CC;">句式转换 · 病句修改</div>
+      </div>
+      <div style="color: #C7C7CC; font-size: 16px;">🔒</div>
+    </div>
+
+    <!-- L5 未解锁 -->
+    <div style="background: white; border-radius: 12px; padding: 16px; display: flex; align-items: center; gap: 14px; opacity: 0.5;">
+      <div style="width: 40px; height: 40px; border-radius: 10px; background: #F2F2F7; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; color: #C7C7CC; flex-shrink: 0;">L5</div>
+      <div style="flex:1;">
+        <div style="font-size: 16px; font-weight: 600; color: #C7C7CC;">阅读冒险</div>
+        <div style="font-size: 13px; color: #C7C7CC;">阅读理解训练</div>
+      </div>
+      <div style="color: #C7C7CC; font-size: 16px;">🔒</div>
+    </div>
+
+  </div>
+
+  <!-- 底部统计数据 - 简约 -->
+  <div style="padding: 12px 20px 16px; border-top: 1px solid #F2F2F7; display: flex; gap: 24px; font-size: 14px; color: #8E8E93;">
+    <span>🔥 连续 3 天</span>
+    <span>📊 正确率 85%</span>
+    <span>🏅 3 枚勋章</span>
+  </div>
+</div>
+
+<div class="section" style="margin-top: 20px;">
+  <p style="font-size: 14px; color: #666;"><strong>修改要点：</strong></p>
+  <ul style="font-size: 13px; color: #666;">
+    <li>去掉多色渐变，只用<b>一个蓝色</b>（#007AFF）作为主色</li>
+    <li>已完成灰色打勾✓，当前关卡蓝色光效，未锁定50%透明度</li>
+    <li>科目切换改为 iOS 风格的 Segmented Control</li>
+    <li>留白更多，字体更细，整体更清爽</li>
+  </ul>
+  <p style="font-size: 14px; color: #666; margin-top: 8px;">这样苹果风的感觉对了吗？</p>
+</div>

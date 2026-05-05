@@ -1,0 +1,35 @@
+<h2>📱 目标平台选择</h2>
+<p class="subtitle">适配哪些设备？用什么技术做？</p>
+
+<div class="section">
+  <h3>你希望在哪些设备上用？</h3>
+  <div class="cards" style="display: flex; flex-direction: column; gap: 12px;">
+    <div class="card" data-choice="phone-only" onclick="toggleSelect(this)">
+      <div class="card-body">
+        <h3>A. 手机专用（iPhone/Android）</h3>
+        <p>竖屏设计，微信小程序的尺寸，在在拿手机做</p>
+      </div>
+    </div>
+    <div class="card" data-choice="phone-pad" onclick="toggleSelect(this)">
+      <div class="card-body">
+        <h3>B. 手机+Pad自适应（推荐）</h3>
+        <p>在在用手机做，你也可以在iPad上看他的学习报告，大屏充分利用空间</p>
+      </div>
+    </div>
+    <div class="card" data-choice="all" onclick="toggleSelect(this)">
+      <div class="card-body">
+        <h3>C. 全平台（手机+Pad+电脑）</h3>
+        <p>在在用手机做，你在电脑上也能打开看进度</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>🛠️ 技术实现思路</h3>
+  <div style="display: flex; flex-direction: column; gap: 8px; font-size: 14px;">
+    <div><strong>如果是手机专用：</strong>保持现有设计即可（375px宽度设计），无需适配</div>
+    <div><strong>如果需要自适应：</strong>采用Grid/Flex布局，Pad端可展示更多内容（比如日历和统计并排显示）</div>
+    <div><strong>平台选择：</strong>HTML5网页 vs 微信小程序 vs 其他？</div>
+  </div>
+</div>
