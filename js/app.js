@@ -975,6 +975,7 @@ const Profile = {
             <span class="setting-label">🔊 音效</span>
             <button class="toggle ${soundOn ? 'on' : 'off'}" onclick="Profile.toggleSound()"><div class="toggle-knob"></div></button>
           </div>
+          ${!Store.state.isPractice ? '<div class="setting-row" style="border-bottom:none;"><span class="setting-label">🔄 关卡进度</span><button class="result-btn secondary" style="padding:6px 14px;font-size:13px;width:auto;" onclick="Profile.confirmReset()">重置关卡</button></div>' : ''}
         </div>
 
         <div class="section-card">
@@ -1007,6 +1008,17 @@ const Profile = {
   clearWrong() {
     if (confirm('确定清空吗？')) {
       Store.state.wrongQuestions = [];
+      Store.save();
+      App.render();
+    }
+  },
+
+  confirmReset() {
+    if (confirm('确定要重置所有关卡进度吗？\n（星星、分数、打卡记录都会被清空，音效和错题本保留）')) {
+      Store.state.levelProgress = {};
+      Store.state.scores = [];
+      Store.state.totalStars = 0;
+      Store.state.checkins = {};
       Store.save();
       App.render();
     }
